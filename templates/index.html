@@ -7,56 +7,50 @@
     <link rel="stylesheet" href="{{ url_for('static', filename='css/output.css') }}">
 </head>
 <body>
-        <nav>
-            <a href="#home" class="nav-link"><img src="/static/images/nav/home-svgrepo-com.svg" alt=""> <p>Home</p></a>
-            <a href="#about" class="nav-link"><img src="/static/images/nav/profile-round-1342-svgrepo-com.svg" alt=""> <p>About</p></a>
-            <a href="#skills" class="nav-link"><img src="/static/images/nav/window-dev-tools-svgrepo-com.svg" alt=""> <p>Skills</p></a>
-            <a href="" class="nav-link"><img src="/static/images/nav/experience-svgrepo-com.svg" alt=""> <p>Experience</p></a>
-            <a href="" class="nav-link"><img src="/static/images/nav/phone-svgrepo-com.svg" alt="" class="mr-2 w-4.5 h-4.5"> <p>Contactame</p></a>
-        </nav>
-        
-        <div class="more-sections">
+    <nav>
+        <a href="#home" class="nav-link"><img src="/static/images/nav/home-svgrepo-com.svg" alt=""> <p>Home</p></a>
+        <a href="#about" class="nav-link"><img src="/static/images/nav/profile-round-1342-svgrepo-com.svg" alt=""> <p>About</p></a>
+        <a href="#skills" class="nav-link"><img src="/static/images/nav/window-dev-tools-svgrepo-com.svg" alt=""> <p>Skills</p></a>
+        <a href="#experience" class="nav-link"><img src="/static/images/nav/experience-svgrepo-com.svg" alt=""> <p>Experience</p></a>
+        <a href="#contact" class="nav-link"><img src="/static/images/nav/phone-svgrepo-com.svg" alt="" class="mr-2 w-4.5 h-4.5"> <p>Contactame</p></a>
+    </nav>
     
-            <!-- Input oculto para controlar la animación -->
-            <input type="checkbox" id="phone-menu-toggle" class="peer hidden">
+    <div class="more-sections">
+        <!-- Input oculto para controlar la animación -->
+        <input type="checkbox" id="phone-menu-toggle" class="peer hidden">
 
-            <!-- El botón (ahora es un label conectado al input) -->
-            <label for="phone-menu-toggle" class="hover:bg-white/2 focus:bg-orange-500 py-3 px-3 rounded-full flex gap-2 justify-center items-center md:w-auto hover:backdrop-blur-[1px]">
-                <img src="/static/images/nav/phone-svgrepo-com.svg" alt="" class="max-h-5.5 max-w-5.5">
-            </label>
+        <!-- El botón (ahora es un label conectado al input) -->
+        <label for="phone-menu-toggle" class="hover:bg-white/2 flex focus:bg-orange-500 py-3 px-3 rounded-full gap-2 justify-center items-center md:w-auto hover:backdrop-blur-[1px]">
+            <img src="/static/images/nav/phone-svgrepo-com.svg" alt="" class="max-h-5.5 max-w-5.5">
+        </label>
 
-            <!-- El menú con la animación hacia arriba -->
-            <!-- bottom-full y mb-2 lo colocan arriba. w-max evita que el texto se apriete -->
-            <div class="desplegable">
-                
-                <a href="" class="flex justify-center items-center px-4 py-2 hover:bg-white/30 rounded-lg transition-colors">
-                    <img src="/static/images/nav/school-svgrepo-com.svg" alt="" class="mr-2 w-4.5 h-4.5"> 
-                    <p>Educacion</p>
-                </a>
-                
-                <a href="#projects" class="nav-link flex justify-center items-center px-4 py-2 hover:bg-white/30 rounded-lg transition-colors">
-                    <img src="/static/images/nav/work-alt-svgrepo-com.svg" alt="" class="mr-2 w-4.5 h-4.5"> <p>Projects</p></a>
-
-
-            </div>
-
+        <!-- El menú con la animación hacia arriba -->
+        <div class="desplegable">
+            <a href="#education" class="flex justify-center items-center px-4 py-2 hover:bg-white/30 rounded-lg transition-colors">
+                <img src="/static/images/nav/school-svgrepo-com.svg" alt="" class="mr-2 w-4.5 h-4.5"> 
+                <p>Educacion</p>
+            </a>
+            
+            <a href="#projects" class="nav-link flex justify-center items-center px-4 py-2 hover:bg-white/30 rounded-lg transition-colors">
+                <img src="/static/images/nav/work-alt-svgrepo-com.svg" alt="" class="mr-2 w-4.5 h-4.5"> 
+                <p>Projects</p>
+            </a>
         </div>
-        
+    </div>
 
     <section id="home" class="contenedorPresentacion">
-    <!--    <div class="grupoTextos"> -->
-            <div class="fullstackText">
-                Full-stack
-            </div>
+        <div class="fullstackText">
+            Full-stack
+        </div>
 
-            <div class="jrText">
-                jr. Developer
-            </div>
+        <div class="jrText">
+            jr. Developer
+        </div>
 
-            <div class="miDescripcion">
-                <p class="p-normal">Soy un apasionado por el Front-end, me gusta mucho aprender usando la IA, si me tuviera que definir en una palabra, sería <span class="p-bold">aferrado</span>, en el buen sentido, claro. No desisto de un problema hasta resolverlo y busco por distintos panoramas. 
-                    Mi nombre es <span class="p-bold">Joaquin</span> y soy su mejor opcion ;).</p>
-            </div>
+        <div class="miDescripcion">
+            <p class="p-normal">Soy un apasionado por el Front-end, me gusta mucho aprender usando la IA, si me tuviera que definir en una palabra, sería <span class="p-bold">aferrado</span>, en el buen sentido, claro. No desisto de un problema hasta resolverlo y busco por distintos panoramas. 
+                Mi nombre es <span class="p-bold">Joaquin</span> y soy su mejor opcion ;).</p>
+        </div>
 
         <div class="foto">
             <img src="static/images/miFoto.jpg" alt="foto">
@@ -67,70 +61,62 @@
         <a href="https://github.com/Monreaal"> <img src="/static/images/redes/github-dark.svg" alt=""><p>Github</p></a>
         <a href="https://www.linkedin.com/in/joaquin-romero-monreal-447b45332/"><img src="/static/images/redes/linkedin.svg" alt=""><p>Linkedin</p></a>
         <a href="https://www.instagram.com/flamemonreal/"><img src="/static/images/redes/instagram-mono.svg" alt=""><p>Instagram</p></a>
-        <a href="https://www.instagram.com/flamemonreal/"><img src="/static/images/redes/instagram-mono.svg" alt=""><p>Contactame</p></a>
+        <a href="#contact"><img src="/static/images/redes/instagram-mono.svg" alt=""><p>Contactame</p></a>
         <a href="https://www.instagram.com/flamemonreal/"><img src="/static/images/redes/instagram-mono.svg" alt=""><p>Mi CV</p></a>
-
     </section>
-    <section id="projects" class="contenedorCarouselSlides" >
 
-            <div class="carouselSlides">
-                <div class="tarjeta" style="background-image:url('/static/images/bgExample.jpg');">
-                    <div class="descripcionProyecto">
-                        <h1>Proyecto</h1>
-                        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Deleniti voluptate culpa et iste minima iusto, nulla ut eligendi eius.</p>
-                    </div>
-                </div>
-                <div class="tarjeta" style="background-image:url('/static/images/bgExample.jpg');">
-                    <div class="descripcionProyecto">
-                        <h1>Proyecto</h1>
-                        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Deleniti voluptate culpa et iste minima iusto, nulla ut eligendi eius.</p>
-                    </div>
-                </div>
-                <div class="tarjeta" style="background-image:url('/static/images/bgExample.jpg');">
-                    <div class="descripcionProyecto">
-                        <h1>Proyecto</h1>
-                        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Deleniti voluptate culpa et iste minima iusto, nulla ut eligendi eius.</p>
-                    </div>
-                </div>
-                <div class="tarjeta" style="background-image:url('/static/images/bgExample.jpg');">
-                    <div class="descripcionProyecto">
-                        <h1>Proyecto</h1>
-                        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Deleniti voluptate culpa et iste minima iusto, nulla ut eligendi eius.</p>
-                    </div>
+    <section id="projects" class="contenedorCarouselSlides">
+        <div class="carouselSlides">
+            <div class="tarjeta" style="background-image:url('/static/images/bgExample.jpg');">
+                <div class="descripcionProyecto">
+                    <h1>Proyecto</h1>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Deleniti voluptate culpa et iste minima iusto, nulla ut eligendi eius.</p>
                 </div>
             </div>
+            <div class="tarjeta" style="background-image:url('/static/images/bgExample.jpg');">
+                <div class="descripcionProyecto">
+                    <h1>Proyecto</h1>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Deleniti voluptate culpa et iste minima iusto, nulla ut eligendi eius.</p>
+                </div>
+            </div>
+            <div class="tarjeta" style="background-image:url('/static/images/bgExample.jpg');">
+                <div class="descripcionProyecto">
+                    <h1>Proyecto</h1>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Deleniti voluptate culpa et iste minima iusto, nulla ut eligendi eius.</p>
+                </div>
+            </div>
+            <div class="tarjeta" style="background-image:url('/static/images/bgExample.jpg');">
+                <div class="descripcionProyecto">
+                    <h1>Proyecto</h1>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Deleniti voluptate culpa et iste minima iusto, nulla ut eligendi eius.</p>
+                </div>
+            </div>
+        </div>
 
-            <button class="prevBtn">
-                ❮
-            </button>
-
-            <button class="nextBtn" >
-                ❯
-            </button>
+        <button class="prevBtn">❮</button>
+        <button class="nextBtn">❯</button>
     </section>
     
     <section id="about" class="aboutMe">
-                <h2>.../About me...</h2>
-                <p class="p-normal">Actualmente soy un estudiante de Ingeniería en software y desarrollador web, combino nitrabajo como planner la universidad con un 
-                    proyecto de un software de analisis de incidencias basado en el formato que cree y aumentó mas de un millon de pesos la facturación.
-                    
-                    <br><br>Soy un persona con buen ojo para el front y con buenas habilidades para el backend, mi meta es convertirme en un desarrollador 
-                    full-stack siempre enfocado en generar soluciones optimizadas. Siempre he sido una persona muy movida por su curiosidad y eso me llevo a conocer
-                    el mundo del software y las infinitas posibilidades que nos brinda.
-                    
-                    <br>En cuanto a mi manera de desarrollar siempre procuro primero la UX antes de la UI, pues es mejor una aplicacion funcional y entendible que una con 
-                    miles de efectos y decoraciones<span class="p-bold">Joaquin</span> y soy su mejor opcion ;).</p>
+        <h2>.../About me...</h2>
+        <p class="p-normal">Actualmente soy un estudiante de Ingeniería en software y desarrollador web, combino mi trabajo como planner y la universidad con un 
+            proyecto de un software de analisis de incidencias basado en el formato que cree y aumentó mas de un millon de pesos la facturación.
+            
+            <br><br>Soy un persona con buen ojo para el front y con buenas habilidades para el backend, mi meta es convertirme en un desarrollador 
+            full-stack siempre enfocado en generar soluciones optimizadas. Siempre he sido una persona muy movida por su curiosidad y eso me llevo a conocer
+            el mundo del software y las infinitas posibilidades que nos brinda.
+            
+            <br>En cuanto a mi manera de desarrollar siempre procuro primero la UX antes de la UI, pues es mejor una aplicacion funcional y entendible que una con 
+            miles de efectos y decoraciones. Mi nombre es <span class="p-bold">Joaquin</span> y soy su mejor opcion ;).</p>
     </section>
     
     <section id="skills" class="skillContainer">
-
-        <h1 >Mis Habilidades</h1>
+        <h1>Mis Habilidades</h1>
         <p class="p-normal">A continuación se muestran algunas de las habilidades que he adquirido a lo largo de mi carrera como desarrollador web. 
             Estas habilidades me permiten crear aplicaciones web modernas y eficientes, así como también trabajar en equipo y resolver problemas de manera efectiva.</p>
 
         <h2 class="skillTitle">Front-end</h2>
         <div class="skillsSection">
-
             <div class="stackItem">
                 <div class="stackIcon" style="filter: drop-shadow(rgb(242, 78, 30) 0px 0px 10px); border: 4px solid rgb(242, 78, 30);">
                     <img src="/static/images/skills/html5.svg" alt="HTML">
@@ -172,12 +158,10 @@
                 </div>
                 <p>React</p>
             </div>
-            
         </div>
             
         <h2 class="skillTitle">Back-end</h2>
         <div class="skillsSection">
-            
             <div class="stackItem">
                 <div class="stackIcon" style="filter: drop-shadow(rgb(55, 118, 171) 0px 0px 10px); border: 4px solid rgb(55, 118, 171);">
                     <img src="/static/images/skills/python.svg" alt="Python">
@@ -226,7 +210,6 @@
                 </div>
                 <p>Node.js</p>
             </div>
-
         </div>
 
         <h2 class="skillTitle">Análisis de Datos y Herramientas</h2>
@@ -255,7 +238,6 @@
 
         <h2 class="skillTitle">Infraestructura</h2>
         <div class="skillsSection">
-
             <div class="stackItem">
                 <div class="stackIcon" style="filter: drop-shadow(rgb(233, 84, 32) 0px 0px 10px); border: 4px solid rgb(233, 84, 32);">
                     <img src="/static/images/skills/ubuntu.svg" alt="Ubuntu">
@@ -265,11 +247,10 @@
 
             <div class="stackItem">
                 <div class="stackIcon" style="filter: drop-shadow(rgb(32, 183, 233) 0px 0px 10px); border: 4px solid rgb(32, 183, 233);">
-                    <img src="/static/images/skills/cron.svg" alt="Ubuntu">
+                    <img src="/static/images/skills/cron.svg" alt="Cron Jobs">
                 </div>
                 <p>Cron Jobs</p>
             </div>
-
         </div>
 
         <h2 class="skillTitle">Otras Herramientas</h2>
@@ -294,12 +275,190 @@
                 </div>
                 <p>Git</p>
             </div>
-
         </div>
-
     </section>
 
-<script src="/static/js/scripts.js"></script>
-</div>
+    <!-- SECCIÓN EXPERIENCIA -->
+    <section id="experience" class="sectionContainer">
+        <h1 class="sectionTitle">Experiencia</h1>
+        <p class="p-normal">Trayectoria combinando planeación operativa y desarrollo de software orientado a resolver cuellos de botella reales.</p>
+
+        <div class="timelineWrapper">
+            <article class="timelineCard">
+                <span class="timelineDot"></span>
+                <div class="cardHeader">
+                    <div>
+                        <h2 class="cardRole">Planner & Desarrollador de Software Interno</h2>
+                        <p class="cardCompany">Operaciones & Automatización</p>
+                    </div>
+                    <span class="dateBadge">Actualidad</span>
+                </div>
+                <p class="cardDescription">
+                    Gestión de planeación operativa y diseño de un sistema de análisis de incidencias basado en formato propio, logrando optimizar el seguimiento y <span class="p-bold">aumentar más de un millón de pesos la facturación</span>.
+                </p>
+                <div class="tagList">
+                    <span class="techTag">Python</span>
+                    <span class="techTag">Excel Avanzado</span>
+                    <span class="techTag">Análisis de Datos</span>
+                    <span class="techTag">Automatización</span>
+                </div>
+            </article>
+
+            <article class="timelineCard">
+                <span class="timelineDot"></span>
+                <div class="cardHeader">
+                    <div>
+                        <h2 class="cardRole">Desarrollador Full-Stack Jr. (Servicio Social)</h2>
+                        <p class="cardCompany">Desarrollo Web & Bases de Datos</p>
+                    </div>
+                    <span class="dateBadge">2026</span>
+                </div>
+                <p class="cardDescription">
+                    Construcción de interfaces web responsivas, modelado de consultas en bases de datos relacionales, manejo de almacenamiento en la nube y automatización de tareas programadas en servidor Linux.
+                </p>
+                <div class="tagList">
+                    <span class="techTag">JavaScript</span>
+                    <span class="techTag">Flask</span>
+                    <span class="techTag">PostgreSQL</span>
+                    <span class="techTag">Supabase</span>
+                    <span class="techTag">Ubuntu / Cron</span>
+                </div>
+            </article>
+
+            <article class="timelineCard">
+                <span class="timelineDot"></span>
+                <div class="cardHeader">
+                    <div>
+                        <h2 class="cardRole">Desarrollador Web Full-Stack</h2>
+                        <p class="cardCompany">Proyectos Independientes & Portafolio</p>
+                    </div>
+                    <span class="dateBadge">2025 – Presente</span>
+                </div>
+                <p class="cardDescription">
+                    Prototipado UX/UI en Figma y desarrollo de aplicaciones web de extremo a extremo priorizando usabilidad, rendimiento y código mantenible.
+                </p>
+                <div class="tagList">
+                    <span class="techTag">React</span>
+                    <span class="techTag">TypeScript</span>
+                    <span class="techTag">Tailwind CSS</span>
+                    <span class="techTag">Node.js</span>
+                    <span class="techTag">Figma</span>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- SECCIÓN EDUCACIÓN -->
+    <section id="education" class="sectionContainer">
+        <h1 class="sectionTitle">Educación</h1>
+        <p class="p-normal">Formación académica y aprendizaje técnico continuo enfocado en ingeniería de software y arquitectura web.</p>
+
+        <div class="educationGrid">
+            <article class="eduCard">
+                <div class="cardHeader">
+                    <div class="eduTitleGroup">
+                        <div class="eduIconBadge">
+                            <img src="/static/images/nav/school-svgrepo-com.svg" alt="Universidad">
+                        </div>
+                        <div>
+                            <h2 class="cardRole">Ingeniería en Software</h2>
+                            <p class="cardCompany">Monterrey, Nuevo León</p>
+                        </div>
+                    </div>
+                    <span class="dateBadge">En curso</span>
+                </div>
+                <p class="cardDescription">
+                    Enfoque en ingeniería de requisitos, bases de datos relacionales, desarrollo web full-stack, estructuras de datos y optimización de procesos mediante software.
+                </p>
+            </article>
+
+            <article class="eduCard">
+                <div class="cardHeader">
+                    <div class="eduTitleGroup">
+                        <div class="eduIconBadge">
+                            <img src="/static/images/nav/window-dev-tools-svgrepo-com.svg" alt="Especialización">
+                        </div>
+                        <div>
+                            <h2 class="cardRole">Especialización Full-Stack & Datos</h2>
+                            <p class="cardCompany">Formación Práctica & IA</p>
+                        </div>
+                    </div>
+                    <span class="dateBadge">Continuo</span>
+                </div>
+                <p class="cardDescription">
+                    Desarrollo de ecosistemas modernos con React, TypeScript y Tailwind CSS en el cliente, respaldados por APIs en Python/Flask, Node.js, PostgreSQL y flujos asistidos por IA.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- SECCIÓN CONTACTO -->
+    <section id="contact" class="sectionContainer">
+        <h1 class="sectionTitle">Contáctame</h1>
+        <p class="p-normal">¿Tienes una vacante Jr., un proyecto web o una idea que necesite ejecución? Escríbeme y lo resolvemos.</p>
+
+        <div class="contactGrid">
+            <div class="contactInfoCol">
+                <a href="mailto:joaquin.monreal@ejemplo.com" class="contactLinkCard">
+                    <img src="/static/images/nav/phone-svgrepo-com.svg" alt="Correo">
+                    <div>
+                        <p class="contactLabel">Correo directo</p>
+                        <p class="contactValue">joaquin.monreal@ejemplo.com</p>
+                    </div>
+                </a>
+
+                <a href="https://www.linkedin.com/in/joaquin-romero-monreal-447b45332/" target="_blank" rel="noopener noreferrer" class="contactLinkCard">
+                    <img src="/static/images/redes/linkedin.svg" alt="LinkedIn">
+                    <div>
+                        <p class="contactLabel">LinkedIn</p>
+                        <p class="contactValue">Joaquín Romero Monreal</p>
+                    </div>
+                </a>
+
+                <a href="https://github.com/Monreaal" target="_blank" rel="noopener noreferrer" class="contactLinkCard">
+                    <img src="/static/images/redes/github-dark.svg" alt="GitHub">
+                    <div>
+                        <p class="contactLabel">GitHub</p>
+                        <p class="contactValue">github.com/Monreaal</p>
+                    </div>
+                </a>
+
+                <a href="https://www.instagram.com/flamemonreal/" target="_blank" rel="noopener noreferrer" class="contactLinkCard">
+                    <img src="/static/images/redes/instagram-mono.svg" alt="Instagram">
+                    <div>
+                        <p class="contactLabel">Instagram</p>
+                        <p class="contactValue">@flamemonreal</p>
+                    </div>
+                </a>
+            </div>
+
+            <form action="mailto:joaquin.monreal@ejemplo.com" method="post" enctype="text/plain" class="contactForm">
+                <div class="formGroup">
+                    <label for="nombre" class="formLabel">Nombre</label>
+                    <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre o empresa" class="formInput">
+                </div>
+
+                <div class="formGroup">
+                    <label for="email" class="formLabel">Correo electrónico</label>
+                    <input type="email" id="email" name="email" required placeholder="tu@correo.com" class="formInput">
+                </div>
+
+                <div class="formGroup">
+                    <label for="mensaje" class="formLabel">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" rows="4" required placeholder="Cuéntame sobre el puesto o proyecto..." class="formTextarea"></textarea>
+                </div>
+
+                <button type="submit" class="submitBtn">
+                    Enviar mensaje
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="portfolioFooter">
+        <p class="p-normal">Diseñado y desarrollado por <span class="p-bold">Joaquín Monreal</span> · Monterrey, N.L.</p>
+    </footer>
+
+    <script src="/static/js/scripts.js"></script>
 </body>
 </html>

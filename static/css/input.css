@@ -1,13 +1,12 @@
 /* src/input.css */
 @import "tailwindcss";
 
-/* Tu clase personalizada sigue funcionando igual */
-
 @theme {
   --shadow-3xl: 0 30px 25px rgba(0, 0, 0, 0.5);
   --shadow-l: 0 0 20px rgba(0, 0, 0, 0.5);
   --blur-xs: 2px;
 }
+
 @utility no-scrollbar {
   /* Firefox */
   scrollbar-width: none; 
@@ -19,33 +18,35 @@
     display: none; 
   }
 }
-button{
-  @apply cursor-pointer
-}
-body{
-  @apply bg-zinc-900 text-white items-center justify-center min-h-screen flex flex-col w-full pb-10
+
+button {
+  @apply cursor-pointer;
 }
 
-.more-sections{
+body {
+  @apply bg-zinc-900 text-white items-center justify-center min-h-screen flex flex-col w-full pb-24 md:pb-12;
+}
+
+.more-sections {
   @apply bg-zinc-700/50 shadow-xs shadow-zinc-800 border border-amber-50/5 rounded-full
-  fixed  bottom-15 right-3 
+  fixed bottom-15 right-3 
   cursor-pointer no-scrollbar flex
   p-0.5 m-3 z-100 
-  backdrop-blur-xs 
+  backdrop-blur-xs;
 }
-.desplegable{
-   @apply text-black absolute right-0 bottom-full mb-2 w-max bg-white shadow-xs shadow-zinc-800 border border-amber-50/5 backdrop-blur-md rounded-xl p-0.5 flex flex-col z-10 gap-1
-  
-   origin-bottom transform transition-all duration-100 ease-out 
-  scale-y-0 opacity-0 peer-checked:scale-y-100 peer-checked:opacity-100
-  hover:backdrop-blur-[1px]                      
-}
-.desplegable a{
-  @apply flex justify-start items-center px-4 py-2 hover:bg-zinc-300 rounded-lg transition-colors
 
+.desplegable {
+  @apply text-black absolute right-0 bottom-full mb-2 w-max bg-white shadow-xs shadow-zinc-800 border border-amber-50/5 backdrop-blur-md rounded-xl p-0.5 flex flex-col z-10 gap-1
+  origin-bottom transform transition-all duration-100 ease-out 
+  scale-y-0 opacity-0 peer-checked:scale-y-100 peer-checked:opacity-100
+  hover:backdrop-blur-[1px];                      
+}
+
+.desplegable a {
+  @apply flex justify-start items-center px-4 py-2 hover:bg-zinc-300 rounded-lg transition-colors
   focus:bg-orange-500 
   gap-2
-  hover:backdrop-blur-[1px]
+  hover:backdrop-blur-[1px];
 }
 
 nav {
@@ -73,101 +74,248 @@ nav p {
   @apply hidden md:block font-light;
 }
 
-.contenedorPresentacion { /**md:grid-cols-[1fr_1fr_minmax(0,350px)] define el ancho maximo de la col-3*/
-  @apply  mb-5 mt-2 px-3 md:pt-12 md:m-3 grid grid-cols-2 grid-rows-3 md:grid-cols-[minmax(0,500px)_minmax(0,800px)_minmax(0,300px)] md:grid-rows-2 text-white font-bold text-left
+.contenedorPresentacion {
+  @apply mb-5 mt-2 px-3 md:pt-12 md:m-3 grid grid-cols-2 grid-rows-3 md:grid-cols-[minmax(0,500px)_minmax(0,800px)_minmax(0,300px)] md:grid-rows-2 text-white font-bold text-left;
 }
+
 .fullstackText {
-  @apply col-start-1 row-start-1 text-5xl md:text-8xl md:col-span-2 font-black font-mono flex justify-start items-end md:tracking-widest
+  @apply col-start-1 row-start-1 text-5xl md:text-8xl md:col-span-2 font-black font-mono flex justify-start items-end md:tracking-widest;
 }
 
 .jrText {
-  @apply col-start-1 row-start-2 md:col-start-2 md:row-start-2 text-3xl md:text-7xl md:font-bold font-mono italic flex items-start md:relative md:-top-4 md:-right-4 md:tracking-wide
+  @apply col-start-1 row-start-2 md:col-start-2 md:row-start-2 text-3xl md:text-7xl md:font-bold font-mono italic flex items-start md:relative md:-top-4 md:-right-4 md:tracking-wide;
 }
 
 .miDescripcion {
-  @apply  col-start-1 col-span-2 row-start-3 md:col-span-1 md:row-start-2 max-w-[500px] md:min-w-[200px] flex items-start 
-}
-.p-normal{
-  @apply md:relative md:left-2 text-gray-400 italic text-sm md:text-base font-normal
-}
-.p-bold{
-  @apply font-semibold italic text-white
+  @apply col-start-1 col-span-2 row-start-3 md:col-span-1 md:row-start-2 max-w-[500px] md:min-w-[200px] flex items-start;
 }
 
-.foto{
-  @apply col-start-2 row-start-1 row-span-2 md:col-start-3 md:row-start-1 md:row-span-2 md:col-span-1 flex items-center justify-center 
-}
-.foto img{
-  @apply rounded-full object-cover h-[190px] w-[190px] md:min-h-[300px] md:min-w-[300px] shadow-l shadow-zinc-500
+.p-normal {
+  @apply md:relative md:left-2 text-gray-400 italic text-sm md:text-base font-normal;
 }
 
-.redes{
-  @apply flex flex-wrap gap-4 justify-center italic font-extralight p-4
+.p-bold {
+  @apply font-semibold italic text-white;
 }
-.redes a{
-  @apply flex flex-row items-center justify-center gap-4 border border-white hover:shadow-sm hover:shadow-gray-400  active:text-black px-6 md:mx-2 rounded-full
+
+.foto {
+  @apply col-start-2 row-start-1 row-span-2 md:col-start-3 md:row-start-1 md:row-span-2 md:col-span-1 flex items-center justify-center;
 }
-.redes img{ 
-  @apply  h-8 w-8 my-2
+
+.foto img {
+  @apply rounded-full object-cover h-[190px] w-[190px] md:min-h-[300px] md:min-w-[300px] shadow-l shadow-zinc-500;
 }
-.redes p{ /*hidden md:block Oculto en moviles, se muestra en pantallas grandes*/
-  @apply hidden md:block
+
+.redes {
+  @apply flex flex-wrap gap-4 justify-center italic font-extralight p-4;
 }
+
+.redes a {
+  @apply flex flex-row items-center justify-center gap-4 border border-white hover:shadow-sm hover:shadow-gray-400 active:text-black px-6 md:mx-2 rounded-full;
+}
+
+.redes img { 
+  @apply h-8 w-8 my-2;
+}
+
+.redes p {
+  @apply hidden md:block;
+}
+
 .contenedorCarouselSlides {
-  @apply relative h-64 md:h-80 w-full mx-auto py-9 overflow-hidden
+  @apply relative h-64 md:h-80 w-full mx-auto py-9 overflow-hidden;
 }
+
 .carouselSlides {
-  @apply relative w-full h-full flex justify-center items-center
+  @apply relative w-full h-full flex justify-center items-center;
 }
+
 .tarjeta {
-  @apply absolute left-1/2 top-1/2 w-75 h-50 md:w-150 md:h-50 bg-white rounded-2xl flex items-center justify-center font-bold shadow-gray-600 transition-all duration-300
+  @apply absolute left-1/2 top-1/2 w-75 h-50 md:w-150 md:h-50 bg-white rounded-2xl flex items-center justify-center font-bold shadow-gray-600 transition-all duration-300;
 }
-.tarjeta h1{
-  @apply text-lg font-bold
+
+.tarjeta h1 {
+  @apply text-lg font-bold;
 }
-.tarjeta p{
-  @apply text-sm font-light
+
+.tarjeta p {
+  @apply text-sm font-light;
 }
 
 .prevBtn {
-  @apply absolute left-3 top-1/2 -translate-y-1/2 bg-black/50 text-white p-3 rounded-full hover:bg-black/80 transition z-20
+  @apply absolute left-3 top-1/2 -translate-y-1/2 bg-black/50 text-white p-3 rounded-full hover:bg-black/80 transition z-20;
 }
+
 .nextBtn {
-  @apply absolute right-3 top-1/2 -translate-y-1/2 bg-black/50 text-white p-3 rounded-full hover:bg-black/80 transition z-20
+  @apply absolute right-3 top-1/2 -translate-y-1/2 bg-black/50 text-white p-3 rounded-full hover:bg-black/80 transition z-20;
 }
 
-.descripcionProyecto{
-  @apply bg-black/50 absolute right-0 w-7/10 h-full rounded-r-2xl p-3
+.descripcionProyecto {
+  @apply bg-black/50 absolute right-0 w-7/10 h-full rounded-r-2xl p-3;
 }
 
-.aboutMe{
-  @apply w-full h-full grid grid-cols-1 md:grid-cols-[minmax(0,200px)_minmax(0,800px)] items-center justify-start gap-4 md:gap-8 p-4 md:p-8
+.aboutMe {
+  @apply w-full h-full grid grid-cols-1 md:grid-cols-[minmax(0,200px)_minmax(0,800px)] items-center justify-start gap-4 md:gap-8 p-4 md:p-8 scroll-mt-16;
 }
 
-.skillContainer{
-  @apply w-full h-full justify-start flex flex-col p-4 md:p-8 gap-5
+.skillContainer {
+  @apply w-full h-full justify-start flex flex-col p-4 md:p-8 gap-5 scroll-mt-16;
 }
 
-.skillContainer h1{
-  @apply text-3xl md:text-5xl font-semibold italic text-white drop-shadow-lg shadow-white
+.skillContainer h1 {
+  @apply text-3xl md:text-5xl font-semibold italic text-white drop-shadow-lg shadow-white;
 }
 
-.skillTitle{
-  @apply text-xl md:text-2xl font-semibold italic text-white
+.skillTitle {
+  @apply text-xl md:text-2xl font-semibold italic text-white;
 }
 
-.skillsSection{
-  @apply w-full h-full flex flex-wrap gap-4 md:gap-8 p-4 items-center md:justify-start justify-center
+.skillsSection {
+  @apply w-full h-full flex flex-wrap gap-4 md:gap-8 p-4 items-center md:justify-start justify-center;
 }
 
-.stackItem{
-  @apply flex flex-col gap-2 items-center justify-center hover:scale-105 transition p-1
+.stackItem {
+  @apply flex flex-col gap-2 items-center justify-center hover:scale-105 transition p-1;
 }
 
-.stackIcon{
-  @apply rounded-full flex items-center justify-center p-4
+.stackIcon {
+  @apply rounded-full flex items-center justify-center p-4;
 }
 
-.stackIcon img{
-  @apply  h-11 w-11 md:h-15 md:w-15 
+.stackIcon img {
+  @apply h-11 w-11 md:h-15 md:w-15;
+}
+
+/* =========================================================
+   NUEVAS SECCIONES: EXPERIENCIA, EDUCACIÓN Y CONTACTO
+   ========================================================= */
+
+.sectionContainer {
+  @apply w-full justify-start flex flex-col p-4 md:p-8 gap-5 scroll-mt-16 mt-4;
+}
+
+.sectionTitle {
+  @apply text-3xl md:text-5xl font-semibold italic text-white drop-shadow-lg shadow-white;
+}
+
+/* Experiencia (Timeline vertical) */
+.timelineWrapper {
+  @apply relative flex flex-col gap-6 border-l-2 border-white/20 ml-3 md:ml-6 pl-6 md:pl-8 py-2;
+}
+
+.timelineCard {
+  @apply relative bg-zinc-800/40 border border-white/10 rounded-2xl p-5 md:p-6 backdrop-blur-xs
+  shadow-l shadow-black/40 hover:border-white/30 transition-all duration-300 flex flex-col gap-3;
+}
+
+.timelineDot {
+  @apply absolute -left-[31px] md:-left-[39px] top-6 h-3.5 w-3.5 rounded-full bg-orange-500 border-2 border-zinc-900 shadow-sm shadow-orange-500;
+}
+
+.cardHeader {
+  @apply flex flex-col md:flex-row md:items-center md:justify-between gap-2;
+}
+
+.cardRole {
+  @apply text-lg md:text-2xl font-semibold italic text-white;
+}
+
+.cardCompany {
+  @apply text-sm md:text-base font-mono text-gray-300;
+}
+
+.dateBadge {
+  @apply w-fit rounded-full border border-white/25 bg-white/5 px-3 py-1 text-xs font-mono italic text-gray-300;
+}
+
+.cardDescription {
+  @apply text-gray-400 italic text-sm md:text-base font-normal leading-relaxed;
+}
+
+.tagList {
+  @apply flex flex-wrap gap-2 pt-1;
+}
+
+.techTag {
+  @apply rounded-full border border-white/15 bg-zinc-900/70 px-3 py-1 text-xs font-mono text-gray-300;
+}
+
+/* Educación (Grid responsivo) */
+.educationGrid {
+  @apply grid grid-cols-1 md:grid-cols-2 gap-6 pt-2;
+}
+
+.eduCard {
+  @apply bg-zinc-800/40 border border-white/10 rounded-2xl p-5 md:p-6 backdrop-blur-xs
+  shadow-l shadow-black/40 hover:border-white/30 transition-all duration-300 flex flex-col justify-between gap-4;
+}
+
+.eduTitleGroup {
+  @apply flex items-center gap-3;
+}
+
+.eduIconBadge {
+  @apply flex items-center justify-center rounded-full border border-white/20 bg-white/5 p-3 shrink-0;
+}
+
+.eduIconBadge img {
+  @apply h-6 w-6;
+}
+
+/* Contacto (Enlaces + Formulario HTML puro) */
+.contactGrid {
+  @apply grid grid-cols-1 md:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)] gap-6 md:gap-8 pt-2;
+}
+
+.contactInfoCol {
+  @apply flex flex-col gap-4 justify-center;
+}
+
+.contactLinkCard {
+  @apply flex items-center gap-4 bg-zinc-800/40 border border-white/15 rounded-2xl p-4
+  hover:border-white/40 hover:shadow-sm hover:shadow-gray-400 active:scale-[0.99] transition-all duration-200;
+}
+
+.contactLinkCard img {
+  @apply h-7 w-7 shrink-0;
+}
+
+.contactLabel {
+  @apply text-xs font-mono uppercase tracking-wider text-gray-400;
+}
+
+.contactValue {
+  @apply text-sm md:text-base italic font-semibold text-white break-all;
+}
+
+.contactForm {
+  @apply bg-zinc-800/40 border border-white/10 rounded-2xl p-5 md:p-7 backdrop-blur-xs
+  shadow-l shadow-black/40 flex flex-col gap-4;
+}
+
+.formGroup {
+  @apply flex flex-col gap-1.5;
+}
+
+.formLabel {
+  @apply text-sm italic font-medium text-gray-300;
+}
+
+.formInput {
+  @apply w-full rounded-xl bg-zinc-900/80 border border-white/15 px-4 py-2.5 text-sm md:text-base text-white
+  placeholder:text-gray-500 placeholder:italic focus:outline-none focus:border-orange-500 transition-colors;
+}
+
+.formTextarea {
+  @apply w-full rounded-xl bg-zinc-900/80 border border-white/15 px-4 py-2.5 text-sm md:text-base text-white
+  placeholder:text-gray-500 placeholder:italic focus:outline-none focus:border-orange-500 transition-colors resize-y;
+}
+
+.submitBtn {
+  @apply mt-2 w-full md:w-fit self-end rounded-full border border-white px-7 py-2.5 text-sm md:text-base font-semibold italic text-white
+  hover:bg-orange-500 hover:border-orange-500 focus:bg-orange-500 transition-colors duration-200;
+}
+
+.portfolioFooter {
+  @apply w-full text-center pt-10 pb-4 px-4 border-t border-white/10 mt-8;
 }
