@@ -12,28 +12,35 @@
         <a href="#about" class="nav-link"><img src="/static/images/nav/profile-round-1342-svgrepo-com.svg" alt=""> <p>About</p></a>
         <a href="#skills" class="nav-link"><img src="/static/images/nav/window-dev-tools-svgrepo-com.svg" alt=""> <p>Skills</p></a>
         <a href="#experience" class="nav-link"><img src="/static/images/nav/experience-svgrepo-com.svg" alt=""> <p>Experience</p></a>
-        <a href="#contact" class="nav-link"><img src="/static/images/nav/phone-svgrepo-com.svg" alt="" class="mr-2 w-4.5 h-4.5"> <p>Contactame</p></a>
+        <a href="#projects" class="nav-link nav-desktop-only"><img src="/static/images/nav/work-alt-svgrepo-com.svg" alt=""> <p>Projects</p></a>
+        <a href="#education" class="nav-link nav-desktop-only"><img src="/static/images/nav/school-svgrepo-com.svg" alt=""> <p>Educacion</p></a>
+        <a href="#contact" class="nav-link nav-desktop-only"><img src="/static/images/nav/phone-svgrepo-com.svg" alt=""> <p>Contactame</p></a>
     </nav>
     
     <div class="more-sections">
         <!-- Input oculto para controlar la animación -->
         <input type="checkbox" id="phone-menu-toggle" class="peer hidden">
 
-        <!-- El botón (ahora es un label conectado al input) -->
-        <label for="phone-menu-toggle" class="hover:bg-white/2 flex focus:bg-orange-500 py-3 px-3 rounded-full gap-2 justify-center items-center md:w-auto hover:backdrop-blur-[1px]">
-            <img src="/static/images/nav/phone-svgrepo-com.svg" alt="" class="max-h-5.5 max-w-5.5">
+        <!-- Botón flotante "+" (solo móvil) -->
+        <label for="phone-menu-toggle" class="w-11 h-11 rounded-full flex justify-center items-center cursor-pointer transition-colors hover:bg-white/10 peer-checked:bg-orange-500 peer-checked:[&>span]:rotate-45">
+            <span class="text-2xl font-light leading-none text-white transition-transform duration-200">+</span>
         </label>
 
-        <!-- El menú con la animación hacia arriba -->
+        <!-- Menú desplegable hacia arriba -->
         <div class="desplegable">
-            <a href="#education" class="flex justify-center items-center px-4 py-2 hover:bg-white/30 rounded-lg transition-colors">
-                <img src="/static/images/nav/school-svgrepo-com.svg" alt="" class="mr-2 w-4.5 h-4.5"> 
-                <p>Educacion</p>
+            <a href="#projects" class="nav-link">
+                <img src="/static/images/nav/work-alt-svgrepo-com.svg" alt=""> 
+                <p>Proyectos</p>
+            </a>
+
+            <a href="#education">
+                <img src="/static/images/nav/school-svgrepo-com.svg" alt=""> 
+                <p>Educación</p>
             </a>
             
-            <a href="#projects" class="nav-link flex justify-center items-center px-4 py-2 hover:bg-white/30 rounded-lg transition-colors">
-                <img src="/static/images/nav/work-alt-svgrepo-com.svg" alt="" class="mr-2 w-4.5 h-4.5"> 
-                <p>Projects</p>
+            <a href="#contact">
+                <img src="/static/images/nav/phone-svgrepo-com.svg" alt=""> 
+                <p>Contacto</p>
             </a>
         </div>
     </div>
